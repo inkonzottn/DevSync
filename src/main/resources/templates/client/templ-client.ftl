@@ -31,7 +31,8 @@
     </nav>
 
     <div class="container">
-        <#nested> </div>
+        <#nested>
+    </div>
 
     <footer class="text-center mt-2 py-3 text-muted">
         <p>&copy; 2026 Команда розробників — Курсовий проєкт</p>

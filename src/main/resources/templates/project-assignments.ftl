@@ -9,7 +9,9 @@
 </head>
 <body class="d-flex bg-light">
 
-<#include "sidebar.ftl">
+<div class="sticky-top vh-100">
+    <#include "sidebar.ftl">
+</div>
 
 <div class="main-content flex-grow-1 p-4">
     <div class="container-fluid" style="max-width: 1200px;">

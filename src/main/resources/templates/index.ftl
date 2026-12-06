@@ -16,8 +16,6 @@
                 <#if !isAuth>
                     <a href="/registration" class="btn btn-primary btn-lg px-5 py-3 rounded-pill shadow">Зареєструватись <i class="bi bi-arrow-right ms-2"></i></a>
                     <a href="/login" class="btn btn-light btn-lg px-5 py-3 rounded-pill border">Увійти</a>
-<#--                <#else>-->
-<#--                    <a href="/customer" class="btn btn-primary btn-lg px-5 py-3 rounded-pill shadow">Перейти до проектів</a>-->
                 </#if>
             </div>
         </div>
@@ -42,7 +40,7 @@
                             <i class="bi bi-lightning-charge text-info"></i>
                         </div>
                         <h5 class="fw-bold">Швидка розробка</h5>
-                        <p class="text-muted small">Від ідеї до MVP за тижні, а не місяці. Agile-підхід у кожному проекті.</p>
+                        <p class="text-muted small">Від ідеї до MVP за тижні, а не місяці. Agile-підхід у кожному проєкті.</p>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-3">

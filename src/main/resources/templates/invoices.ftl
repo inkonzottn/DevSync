@@ -7,17 +7,16 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/style.css">
     <style>
-        /* Залізобетонний сайдбар та контент */
-        .sidebar { flex-shrink: 0 !important; }
         .main-content { min-width: 0; overflow-x: hidden; }
-        /* Клікабельна картка інвойсу */
         .invoice-card { transition: transform 0.2s ease, box-shadow 0.2s ease; cursor: pointer; }
         .invoice-card:hover { transform: translateY(-3px); box-shadow: 0 .5rem 1rem rgba(0,0,0,.08) !important; }
     </style>
 </head>
 <body class="d-flex bg-light">
 
-<#include "sidebar.ftl">
+<div class="sticky-top vh-100">
+    <#include "sidebar.ftl">
+</div>
 
 <div class="main-content flex-grow-1 p-4" style="min-width: 0;">
     <div class="container-fluid" style="max-width: 1200px;">

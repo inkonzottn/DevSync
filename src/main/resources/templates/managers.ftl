@@ -7,8 +7,6 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/style.css">
     <style>
-        /* Фікс сайдбару назавжди */
-        .sidebar { flex-shrink: 0 !important; }
         .main-content { min-width: 0; overflow-x: hidden; }
         .manager-card { transition: transform 0.2s ease; }
         .manager-card:hover { transform: translateY(-2px); }
@@ -16,7 +14,9 @@
 </head>
 <body class="d-flex bg-light">
 
-<#include "sidebar.ftl">
+<div class="sticky-top vh-100">
+    <#include "sidebar.ftl">
+</div>
 
 <div class="main-content flex-grow-1 p-4" style="min-width: 0;">
     <div class="container-fluid" style="max-width: 1200px;">

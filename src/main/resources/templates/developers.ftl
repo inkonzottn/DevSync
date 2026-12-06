@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/style.css">
     <style>
-        /* Залізобетонний фікс сайдбару та контенту */
         .sidebar { flex-shrink: 0 !important; }
         .main-content { min-width: 0; overflow-x: hidden; }
         .dev-card { transition: transform 0.2s ease; }
@@ -16,7 +15,9 @@
 </head>
 <body class="d-flex bg-light">
 
-<#include "sidebar.ftl">
+<div class="sticky-top vh-100">
+    <#include "sidebar.ftl">
+</div>
 
 <div class="main-content flex-grow-1 p-4" style="min-width: 0;">
     <div class="container-fluid" style="max-width: 1200px;">
@@ -113,19 +114,6 @@
                                             ${developer.hourlyRate}грн/год
                                         </span>
                                     </div>
-
-<#--                                    <div class="mb-4">-->
-<#--                                        <div class="text-uppercase text-secondary fw-bold mb-2 tracking-wide" style="font-size: 0.7rem;">Технології</div>-->
-<#--                                        <div class="d-flex flex-wrap gap-1">-->
-<#--                                            <#if developer.skills?? && developer.skills?has_content>-->
-<#--                                                <#list developer.skills as skill>-->
-<#--                                                    <span class="badge bg-white border text-secondary fw-medium px-2 py-1 shadow-sm" style="font-size: 0.75rem;">${skill.name}</span>-->
-<#--                                                </#list>-->
-<#--                                            <#else>-->
-<#--                                                <span class="text-muted small fst-italic">Скіли не вказані</span>-->
-<#--                                            </#if>-->
-<#--                                        </div>-->
-<#--                                    </div>-->
                                 </div>
 
                                 <div class="mt-auto bg-light border-top rounded-bottom-4 p-4">
