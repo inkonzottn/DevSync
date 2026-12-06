@@ -1,4 +1,4 @@
-<img width="1580" height="1006" alt="Реєстрація" src="https://github.com/user-attachments/assets/c4f08c44-7e05-4967-8779-b9cb5719592d" /># 🚀 DevSync
+# 🚀 DevSync
 
 ### Ваші ідеї. Наша робота. реальні результати.
 
